@@ -11,5 +11,5 @@ python hgh_anb.py import fresh/shantae/shantae.anb frames new.anb
 copy new.anb fresh\shantae\shantae.anb 
 python hgh_pak.py pack shantae.pak fresh shantae_mod.pak 
 # Note
-shantae.anb or other .anb must be in same folder. make a copy of the tool and make different .anb have their own folder with the tool inside DON'T MIXED THEM!!!! 
+shantae.anb or other .anb must be in same folder. make a copy of the tool and make the the yourpick.anb have their own folder with the tool inside DON'T MIXED THEM!!!! 
 replace the shantae.anb in the command to the .anb you want to use!!! 
